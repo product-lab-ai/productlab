@@ -1,6 +1,6 @@
 # Working on Product Lab
 
-Read PRODUCT.md, PRODUCT.json, SPEC.md, and HANDOFF.md before changing direction.
+Read PRODUCT.md, PRODUCT.json, and SPEC.md before changing direction.
 Apply the repository's product context to its own development.
 
 Preserve the user's intent: audience understanding, useful originality, rapid

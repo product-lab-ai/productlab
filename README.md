@@ -69,7 +69,6 @@ using the documented host workflow.
 - [Current implementation scope](SPEC.md)
 - [Evaluator and command guide](skills/product-lab/references/experiments.md)
 - [Upstream comparison and reuse choices](UPSTREAM.md)
-- [Current handoff](HANDOFF.md)
 
 Run the behavioral checks:
 
